@@ -4,6 +4,7 @@
 **Professor:** MSc. Hugo Menezes Barra — UniSENAI
 **Tema:** Engenharia de Qualidade e Confiabilidade em IA — quantificação de incerteza e *quality gates* de MLOps
 **Ambiente:** Python 3.14.3 · numpy 2.5.5 · scikit-learn 1.10.0 · pytest 9.2.0 (Windows)
+**Repositório (GitHub):** https://github.com/arthurcampana/Senai_Incertezas_IA
 
 ---
 
